@@ -218,3 +218,41 @@ Oil well testing involves a series of complex tasks that require careful plannin
 3. **Review and Lessons Learned**: Conducting a post-test review to identify successes and areas for improvement in future tests.
 
 Each of these tasks is essential for the successful completion of an oil well test and involves collaboration across multiple disciplines and roles.
+
+# Domain (Where)
+
+Well testing can be done in various locations depending on the phase of exploration or production and the specific requirements of the test. Here are some common settings where well testing occurs:
+
+### Onshore Locations
+
+1. **Exploration Fields**: For wells that are newly drilled to explore the viability of an oil or gas field.
+2. **Active Production Fields**: In established fields where production is ongoing. Existing wells might be tested to reassess reservoir conditions.
+3. **Mature or Depleted Fields**: In older fields to determine remaining recoverable reserves or to evaluate enhanced recovery methods.
+
+### Offshore Locations
+
+1. **Shallow Water Platforms**: Fixed platforms in shallower waters where wells are drilled and tested.
+2. **Deepwater and Ultra-Deepwater**: Typically using floating platforms or drilling ships, wells in these settings are tested to evaluate deepwater reserves.
+3. **Subsea Wells**: Wells located on the seabed are connected to a platform or ship via flowlines and control systems, and testing is conducted remotely.
+
+### Unconventional Reservoirs
+
+1. **Tight Oil and Gas Fields**: Wells in low-permeability formations like shale may be tested to evaluate extraction feasibility.
+2. **Coalbed Methane Reservoirs**: Wells may be tested to determine the producibility of methane from coal beds.
+
+### Laboratory Settings
+
+1. **Core Analysis**: In some cases, core samples from the well are tested in labs to get more detailed information on rock and fluid properties.
+  
+### Remote Locations
+
+1. **Desert**: Wells in arid regions might require specialized equipment and logistical planning for testing.
+2. **Arctic**: In extremely cold conditions, well testing is done using specialized equipment that can withstand low temperatures.
+
+### Specialized Testing Sites
+
+1. **Research Wells**: Some wells are drilled purely for research and development purposes, often in collaboration with academic or research institutions.
+  
+2. **Regulatory Test Wells**: Some tests may be conducted to meet specific regulatory or environmental compliance requirements.
+
+Regardless of the location, well testing is a complex operation that requires careful planning and specialized equipment, and it often involves a multidisciplinary team of experts.
