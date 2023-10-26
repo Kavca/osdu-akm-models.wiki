@@ -4,5 +4,5 @@ Here you will find information about the different Projects and Models created a
 
 Issues are created as Issues (Main menu above) and shown also in the Project (Main menu above).
 
-# OSDU-Production-Test model
+`You will find links to different Project/Model Wiki's to the right!`
 
