@@ -1,6 +1,6 @@
 # OSDU Production test models
 
-Some information about Oil Well testing (from ChatGPT)
+Some general information about Oil Well testing (from ChatGPT)
 
 # Purpose and Goals
 
